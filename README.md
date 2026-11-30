@@ -3,6 +3,8 @@
 A custom-built, large-format 4-digit (`HH:MM`) digital clock powered by an **STM32F103C8T6 (Blue Pill)** microcontroller. Each 7-segment bar is constructed from 5 red LEDs wired in series and driven directly via **ULN2003A** Darlington transistor arrays—eliminating multiplexing flicker and delivering uniform, high-brightness output. Time is tracked using the STM32's battery-backed internal RTC and configured via a single touch sensor.
 
 ---
+<img width="3968" height="2976" alt="1" src="https://github.com/user-attachments/assets/252a0061-e396-4480-b7a3-464ffb4218f6" />
+
 
 ## Features
 
@@ -67,6 +69,9 @@ Driving an STM32 GPIO pin `HIGH` ($3.3\text{V}$) activates the corresponding ULN
 
 ---
 
+<img width="3968" height="2976" alt="2" src="https://github.com/user-attachments/assets/2be99305-5c4c-4d5c-82ea-51e00d123ba9" />
+
+
 ## How to Set the Time
 
 The clock uses a simple, single-sensor workflow to adjust the time without extra buttons:
@@ -78,6 +83,7 @@ The clock uses a simple, single-sensor workflow to adjust the time without extra
 5. **Save & Exit:** Leave the sensor untouched for **3 seconds**. The clock will save the new time to the internal RTC and return to normal operation.
 
 ---
+<img width="3968" height="2976" alt="3" src="https://github.com/user-attachments/assets/7e7a742f-cd92-41f0-8a50-3bf9aec6d830" />
 
 ## Flashing the Firmware
 
